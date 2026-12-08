@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: aitoolsathi-pdf-editor-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://aitoolsathi.in,https://www.aitoolsathi.in
+      - key: MAX_UPLOAD_MB
+        value: "50"
